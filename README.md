@@ -24,6 +24,7 @@ GitHub Pages로 배포하며 빌드 과정이 없습니다(`.nojekyll`). HTML을
 1. `homelog/` 폴더를 복사해 새 앱의 영문 이름으로 바꾸고 내용을 고칩니다.
 2. `index.html`의 앱 목록에 항목을 추가합니다.
 3. 같은 AdMob 계정이면 `app-ads.txt`는 그대로 둡니다.
+4. 문의 메일은 모든 앱이 `rootlab26@gmail.com` 하나를 같이 씁니다. 메일 링크의 제목(`?subject=` 뒤)만 앱 이름으로 바꿉니다(예: `[집일지] 문의`).
 
 ## 주의
 
@@ -35,4 +36,5 @@ GitHub Pages로 배포하며 빌드 과정이 없습니다(`.nojekyll`). HTML을
 - 지원 URL: https://haksu-kim.github.io/homelog/
 - 개인정보 처리방침 URL: https://haksu-kim.github.io/homelog/privacy/
 - 이용약관: https://haksu-kim.github.io/homelog/terms/
+- 문의 메일: rootlab26@gmail.com (앱 코드: `AppConfig.supportEmail`, 메일 제목 `[집일지] 문의`)
 - 앱 코드의 주소: HomeLog 저장소 `HomeLog/App/AppConfig.swift`의 `supportURL`, `privacyPolicyURL`
